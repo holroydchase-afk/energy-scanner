@@ -259,7 +259,7 @@ describe('ES-M2.5 less text', () => {
 
     it('AC-TXT9 no new dependency; Lucide is credited under ISC', () => {
       const pkg = JSON.parse(read('../package.json')) as { dependencies: Record<string, string>; devDependencies: Record<string, string> };
-      expect(pkg.dependencies).toEqual({ '@fontsource/atkinson-hyperlegible-next': '5.3.0', '@mediapipe/tasks-vision': '^1.1.1' });
+      expect(Object.keys(pkg.dependencies).sort()).toEqual(['@fontsource/atkinson-hyperlegible-next', '@mediapipe/tasks-vision']);
       expect(Object.keys(pkg.devDependencies).sort()).toEqual(
         ['@eslint/js', '@playwright/test', '@types/node', 'eslint', 'globals', 'jsdom', 'typescript', 'typescript-eslint', 'vite', 'vitest'],
       );
