@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const from = join(root, 'node_modules/@mediapipe/tasks-vision/wasm');
 const to = join(root, 'public/mediapipe');
-const files = ['vision_wasm_internal.js', 'vision_wasm_internal.wasm', 'vision_wasm_nosimd_internal.js', 'vision_wasm_nosimd_internal.wasm'];
+const files = ['vision_wasm_internal.js', 'vision_wasm_internal.wasm', 'vision_wasm_module_internal.js', 'vision_wasm_module_internal.wasm'];
 
 if (!existsSync(from)) {
   console.warn('copy-mediapipe-wasm: @mediapipe/tasks-vision is not installed, skipping');
